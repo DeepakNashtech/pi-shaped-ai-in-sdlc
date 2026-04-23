@@ -1,0 +1,66 @@
+# -----------------------------
+# Node / n8n related
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# n8n local files (if running locally)
+.n8n/
+.n8n/config
+.n8n/database.sqlite
+.n8n/*.db
+.n8n/*.log
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# OS / System files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+logs/
+*.log
+
+# -----------------------------
+# Editor / IDE
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# Build / Cache
+# -----------------------------
+dist/
+build/
+.cache/
+.tmp/
+
+# -----------------------------
+# Assets (optional handling)
+# -----------------------------
+# Ignore large/raw assets if needed
+# assets/raw/
+# assets/tmp/
+
+# But keep your actual project assets
+!assets/
+!assets/**
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.bak
+*.old
+*.tmp
